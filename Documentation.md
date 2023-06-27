@@ -1,4 +1,3 @@
-# Documentation
 ### What is this?
 It's a list of all the scripts that are a part of the NeKoRoSYS First Person Perspective Character Controller framework. It's not just a list of scripts though, for all these scripts also have sub-lists of information regarding their variables and methods.
 
