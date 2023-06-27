@@ -5,16 +5,16 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
 ## Prefabs and GameObjects
 - Canvas
-  - Settings UI and functionality
-  - Mobile gameplay UI
+  - Settings UI and functionality ([`SaveManager`](#User-Interface), [`UISettings`](#User-Interface))
+  - Mobile gameplay UI ([`ControlButton`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlPad`](#NeKoRoSYS-Mobile-Input-Handling))
 - Managers
-  - InputManager
-  - MaterialManager
+  - InputManager ([`PlayerInput`](#Input-Management))
+  - MaterialManager ([`MaterialManager`](#Environment))
   - EventSystem
-- Player
+- Player ([`PlayerManager`](#Player), [`PlayerMovement`](#Player), [`PlayerAudio`](#Player))
   - Head
   - Orientation
-- PlayerCams
+- PlayerCams ([`CameraManager`](#Camera), [`CameraController`](#Camera))
   - Camera
 
 <br>
