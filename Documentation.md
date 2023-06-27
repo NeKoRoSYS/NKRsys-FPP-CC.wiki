@@ -8,15 +8,15 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - <details><summary>MaterialManager</summary>
 
   - <a href="https://bit.ly/nkrsysfppcc-materialmanager" target="blank"> **Implementation** </a>
-  - `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
-  - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
-  - `Awake()`: Initializes the `Instance` singleton.
+  - static class `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
+  - String[] `materialTags`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+  - void `Awake()`: Initializes the `Instance` singleton.
   - Usage:
   ```cs
   materialTag[0] = "Grass";
   if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
   ```
-  - `MaterialManager` is used in: (GameObject)[MaterialManager](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
+  - `MaterialManager` is used in: (`GameObject`)[`Managers/MaterialManager`](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
 
 </details>
 <br>
@@ -37,7 +37,22 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
 ## User Interface
 **Warning** - This save system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
-- SaveManager
+- <details><summary>SaveManager</summary>
+
+  - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs" target="blank"> **Implementation** </a>
+  - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+  - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
+  - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+  - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
+  - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
+  - (`UISettings`) Usage:
+  ```cs
+  SaveManager.SaveSettings(this);
+  SaveManager.LoadSettings(this);
+  ```
+  - `SaveManager` is used in: (`GameObject`)[`Canvas/Settings UI and functionality`](#Prefabs-and-GameObjects) and [`UISettings`](#User-Interface)
+
+</details>
 - UISettings
   - SettingsData
 
