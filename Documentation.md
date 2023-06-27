@@ -38,14 +38,14 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
   - Usage:
   ```cs
-  materialTag[0] = "Grass";
-  if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
+  materialTags[0] = "Grass";
+  if (gameObject.tag == MaterialManager.Instance.materialTags[0]) DoGrassStuff();
   ```
   - `MaterialManager` is used in: (`GameObject`)[`Managers/MaterialManager`](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
 
   <br>
 
-  *Why make a class just to list tags when we can just compare tags directly?* `PlayerAudio`'s material detection system for footsteps (props to Termi for helping me with this!!) uses the `System.Array.IndexOf()` method to quickly iterate through tags that are only for defining materials. This means that we can avoid long if-else statements, and we don't have to manually specify which material tag to compare our gameObject's tag with.
+  *Why make a class to list tags when we can just compare tags directly?* `PlayerAudio`'s material detection system for footsteps (props to Termi for helping me with this!!) uses the `System.Array.IndexOf()` method to quickly iterate through tags that are only for defining materials. This means that we can avoid long if-else statements, and we don't have to manually specify which material tag to compare our gameObject's tag with.
 
 </details>
 
@@ -55,7 +55,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 **Warning** - This save and load system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
 - <details><summary>SaveManager</summary>
 
-  - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs" target="blank"> **Implementation** </a>
+  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs)
   - <details><summary>Variables</summary>
 
     - static readonly string `path`: The path in which the Binary save file is stored.
@@ -86,8 +86,37 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
 </details>
 
-- UISettings
-  - SettingsData
+- <details><summary>UISettings</summary>
+  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/Player/UISettings.cs)
+  - <details><summary>Variables</summary>
+
+    - static readonly string `path`: The path in which the Binary save file is stored.
+    - static readonly string `json`: A variant of `path`, stores the JSON save file on the same path.
+
+    </details>
+
+  - <details><summary>Initialization</summary>
+
+    - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
+    - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+
+    </details>
+
+  - <details><summary>Events and Callbacks</summary>
+
+    - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
+    - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+
+    </details>
+
+  - <details><summary>SettingsData</summary>
+
+    </details>
+
+  -  Usage: Inspect the `Canvas` prefab.
+  - `UISettings` is used in: [`SaveManager`](#User-Interface) and [`PlayerManager`](#Player)
+
+</details>
 
 <br>
 
