@@ -56,6 +56,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - <details><summary>SaveManager</summary>
 
   - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs)
+
   - <details><summary>Variables</summary>
 
     - static readonly string `path`: The path in which the Binary save file is stored.
