@@ -1,20 +1,14 @@
 # Documentation
 
-<details><summary>Does not work</summary>
-[hi](https://hello.ca)
-</details>
-
-
-<details><summary>Does work</summary>
-
-[hi](https://hello.ca)
-
-</details>
-
 <br>
 
 ## Environment
-- MaterialManager
+- <details><summary>MaterialManager</summary>
+
+  - `Instance`: A singleton which makes it easy to access during runtime without caching it into the scripts.
+  - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+
+</details>
 
 <br>
 
