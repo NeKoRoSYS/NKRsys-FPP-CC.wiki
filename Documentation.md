@@ -100,15 +100,34 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
   - <details><summary>Initialization</summary>
 
-    - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
-    - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+    - void `Awake()`: Initializes the `Instance` singleton, disables the ability to interact with the save button, and creates new arrays for toggles and sliders.
+    - IEnumerator `Start()`: Waits until `playerManager` is no longer null so that it can assign references and load the settings data.
+    - void `InitializePlayerData()`: Assigns the values of UI elements to variables after successfully loading save file data.
 
     </details>
 
   - <details><summary>Events and Callbacks</summary>
 
-    - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
-    - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+    - void `OnEnable()`: Subscribes to UnityEvents.
+    - void `OnDisable()`: Unsubscribes to UnityEvents.
+    - void `FrameRateCallback()`: Gets called if user attempts to change framerate.
+    - void `JoystickCallback()`: Gets called if user attempts to change joystick type.
+    - void `ButtonCallback()`: Gets called if any of the buttons are pressed.
+    - void `ToggleCallback()`: Gets called if any of the toggles are changed.
+    - void `SliderCallback()`: Gets called if any of the slider values are modified.
+
+    </details>
+
+  - <details><summary>Saving</summary>
+
+    - void `SaveSettingsData()`: Gets called when the save button is pressed.
+
+    </details>
+
+  - <details><summary>Loading</summary>
+
+    - void `ResetSettingsData(bool reset)`: Resets save file data by feeding the `LoadSettingsData()` Coroutine's `reset` parameter with `true`.
+    - IEnumerator `LoadSettingsData(bool reset)`: Attempts to load the existing `SettingsData` save file, then assign all the data to the values of the UI elements.
 
     </details>
 
