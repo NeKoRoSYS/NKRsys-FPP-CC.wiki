@@ -47,7 +47,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - <details><summary>Loading</summary
+  - <details><summary>Loading</summary>
 
     - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
     - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
