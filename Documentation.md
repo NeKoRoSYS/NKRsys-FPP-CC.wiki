@@ -43,6 +43,8 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   ```
   - `MaterialManager` is used in: (`GameObject`)[`Managers/MaterialManager`](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
 
+  *Why make a class just to list tags when we can just compare tags directly?* `PlayerAudio`'s material-based footsteps detection system (props to Termi for helping me with this!!) uses the `System.Array.IndexOf()` method to quickly iterate through tags that are only for defining materials. This means that we can avoid long if-else statements, and we don't have to manually specify which material tag to compare our gameObject's tag to.
+
 </details>
 
 <br>
