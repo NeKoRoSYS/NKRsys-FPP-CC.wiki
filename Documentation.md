@@ -133,6 +133,10 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
   - <details><summary>SettingsData</summary>
 
+    - Variables: All of the variables in SettingsData are the same as the variables in UISettings. However, toggles and sliders are changed into bools and float values respectively.
+    - static `SettingsData FromDefault()`: Returns hardcoded default values for the settings to load, only used if user wants to reset settings or when the save and load system cannot find the save file.
+    - static `SettingsData FromSettings(UISettings uISettings)`: Returns the modified values to the save and load system so that it knows what to save.
+
     </details>
 
   -  Usage: Inspect the `Canvas` prefab.
@@ -149,12 +153,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - EnhancedTouchInitializer
 - ControlButton
 - ControlPad
-### [Modified] Joystick Pack by Fenerax Studios
-- Joystick Base
-- DynamicJoystick
-- FloatingJoystick
-- VariableJoystick
-- EditorGUI
 
 <br>
 
