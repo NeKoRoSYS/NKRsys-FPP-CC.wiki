@@ -40,6 +40,13 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - <details><summary>SaveManager</summary>
 
   - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs" target="blank"> **Implementation** </a>
+  - <details><summary>Variables</summary>
+
+    - static readonly string `path`: The path in which the Binary save file is stored.
+    - static readonly string `json`: A variant of `path`, stores the JSON save file on the same path.
+
+    </details>
+
   - <details><summary>Saving</summary>
 
     - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
