@@ -8,8 +8,13 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - <details><summary>MaterialManager</summary>
 
   - <a href="https://bit.ly/nkrsysfppcc-materialmanager" target="blank"> **Implementation** </a>
-  - static class `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
-  - String[] `materialTags`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+  - <details><summary>Variables</summary>
+
+    - static class `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
+    - String[] `materialTags`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+
+    </details>
+
   - void `Awake()`: Initializes the `Instance` singleton.
   - Usage:
   ```cs
