@@ -7,7 +7,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 ## Environment
 - <details><summary>MaterialManager</summary>
 
-  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-FPP-CC/blob/main/Assets/Project/Runtime/Scripts/MaterialManager.cs){:target="_blank"}
+  - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/blob/main/Assets/Project/Runtime/Scripts/MaterialManager.cs" target="_blank"> **Implementation** </a>
   - `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
   - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
   - `Awake()`: Initializes the `Instance` singleton.
