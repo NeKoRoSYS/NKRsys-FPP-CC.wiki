@@ -3,7 +3,7 @@
 <br>
 
 ## Environment
-- <details><summary>MaterialManager</summary>
+- <details><summary>class `MaterialManager`</summary>
 
   - `Instance`: A singleton which makes it easy to access during runtime without caching it into the scripts.
   - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
@@ -20,36 +20,36 @@
 <br>
 
 ## User Interface
-- SaveManager
-- UISettings
-
+- class `SaveManager`
+- class `UISettings`
+  - class `SettingsData`
 <br>
 
 ## Input Management
-- Unity's New Input Management
-- PlayerInput
+- package `Unity's New Input Management`
+- class `PlayerInput`
 ### NeKoRoSYS Mobile Input Handling
-- EnhancedTouchInitializer
-- ControlButton
-- ControlPad
+- class `EnhancedTouchInitializer`
+- class `ControlButton`
+- class `ControlPad`
 ### [Modified] Joystick Pack by Fenerax Studios
-- Joystick Base
-- Dynamic Joystick
-- Floating Joystick
-- Variable Joystick
-- Editor GUI
+- class `Joystick` Base
+- class `DynamicJoystick`
+- class `FloatingJoystick`
+- class `VariableJoystick`
+- EditorGUI
 
 <br>
 
 ## Player
-- PlayerManager
-- PlayerMovement
-  - MoveData
-  - Movement States
-- PlayerAudio
+- class `PlayerManager`
+- class `PlayerMovement`
+  - class `MoveData`
+  - interface `MovementState`
+- class `PlayerAudio`
 
 <br>
 
 ## Camera
-- CameraManager
-- CameraController
+- class `CameraManager`
+- class `CameraController`
