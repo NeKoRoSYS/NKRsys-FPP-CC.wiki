@@ -36,7 +36,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - Usage:
+  - Example Usage:
   ```cs
   materialTags[0] = "Grass";
   if (gameObject.tag == MaterialManager.Instance.materialTags[0]) DoGrassStuff();
@@ -78,7 +78,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - (`UISettings`) Usage:
+  - (`UISettings`) Example Usage:
   ```cs
   SaveManager.SaveSettings(this);
   SettingsData settingsData = SaveManager.LoadSettings();
@@ -139,7 +139,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  -  Usage: Inspect the `Canvas` prefab.
+  -  Example Usage: *You're not really supposed call it via code, just use the UI Canvas to call whatever's inside.*
   - `UISettings` is used in: [`SaveManager`](#User-Interface) and [`PlayerManager`](#Player).
 
 </details>
@@ -177,7 +177,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - Usage:
+  - Example Usage:
   ```cs
   Vector2 moveInput = PlayerInput.Instance.MoveAction.ReadValue<Vector2>().normalized;
   playerManager.GetCharacterController().Move(new Vector3(moveInput.x, 0f, moveInput.y) * Time.deltaTime);
