@@ -147,7 +147,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 <br>
 
 ## Input Management
-- Unity's New Input Management
 - PlayerInput
 ### NeKoRoSYS Mobile Input Handling
 - EnhancedTouchInitializer
