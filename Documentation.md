@@ -7,6 +7,12 @@
 
   - `Instance`: A singleton which makes it easy to access during runtime without caching it into the scripts.
   - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
+  - `Awake()`: Initializes the `Instance` singleton.
+  - Usage:
+  ```cs
+  materialTag[0] = "Grass";
+  if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
+  ```
 
 </details>
 
