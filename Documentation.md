@@ -15,7 +15,12 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - void `Awake()`: Initializes the `Instance` singleton.
+  - <details><summary>Initialization</summary>
+
+    - void `Awake()`: Initializes the `Instance` singleton.
+
+    </details>
+
   - Usage:
   ```cs
   materialTag[0] = "Grass";
@@ -39,6 +44,8 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   - Orientation
 - PlayerCams
   - Camera
+
+<br>
 
 ## User Interface
 **Warning** - This save and load system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
