@@ -40,14 +40,17 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - <details><summary>SaveManager</summary>
 
   - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs" target="blank"> **Implementation** </a>
-  - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
-  - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+  - <details><summary>Saving</summary>
+    - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
+    - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
+  </details>
+
   - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
   - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
   - (`UISettings`) Usage:
   ```cs
   SaveManager.SaveSettings(this);
-  SaveManager.LoadSettings(this);
+  SettingsData settingsData = SaveManager.LoadSettings();
   ```
   - `SaveManager` is used in: (`GameObject`)[`Canvas/Settings UI and functionality`](#Prefabs-and-GameObjects) and [`UISettings`](#User-Interface)
 
