@@ -16,7 +16,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   materialTag[0] = "Grass";
   if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
   ```
-  - `MaterialManager` is used in: (GameObject)[MaterialManager](#Prefabs) and [`PlayerAudio`](#Player)
+  - `MaterialManager` is used in: (GameObject)[MaterialManager](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
 
 </details>
 <br>
