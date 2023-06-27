@@ -5,7 +5,7 @@
 ## Environment
 - <details><summary>MaterialManager</summary>
 
-  - `Instance`: A singleton which makes it easy to access during runtime without caching it into the scripts.
+  - `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
   - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
   - `Awake()`: Initializes the `Instance` singleton.
   - Usage:
