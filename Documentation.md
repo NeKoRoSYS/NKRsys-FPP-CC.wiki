@@ -179,8 +179,8 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
   - Usage:
   ```cs
-  materialTags[0] = "Grass";
-  if (gameObject.tag == MaterialManager.Instance.materialTags[0]) DoGrassStuff();
+  Vector2 moveInput = PlayerInput.Instance.MoveAction.ReadValue<Vector2>().normalized;
+  playerManager.GetCharacterController().Move(new Vector3(moveInput.x, 0f, moveInput.y) * Time.deltaTime);
   ```
   - `PlayerInput` is used in: [`PlayerManager`](#Player), [`PlayerMovement`](#Player), and [`CameraController`](#Camera)
 
