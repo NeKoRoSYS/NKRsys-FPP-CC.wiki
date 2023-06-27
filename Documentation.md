@@ -3,6 +3,22 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
 <br>
 
+## Prefabs and GameObjects
+- Canvas
+  - Settings UI and functionality
+  - Mobile gameplay UI
+- Managers
+  - InputManager
+  - MaterialManager
+  - EventSystem
+- Player
+  - Head
+  - Orientation
+- PlayerCams
+  - Camera
+
+<br>
+
 ## Environment
 - <details><summary>MaterialManager</summary>
 
@@ -28,21 +44,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   - `MaterialManager` is used in: (`GameObject`)[`Managers/MaterialManager`](#Prefabs-and-GameObjects) and [`PlayerAudio`](#Player)
 
 </details>
-<br>
-
-## Prefabs and GameObjects
-- Canvas
-  - Settings UI and functionality
-  - Mobile gameplay UI
-- Managers
-  - InputManager
-  - MaterialManager
-  - EventSystem
-- Player
-  - Head
-  - Orientation
-- PlayerCams
-  - Camera
 
 <br>
 
