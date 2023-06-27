@@ -194,7 +194,7 @@ I made this specifically for the Input System package.
 ### [Modified] Joystick Pack by Fenerax Studios
 - Joystick Base
 - VariableJoystick
-- EditorGUI
+- VariableJoystick EditorGUI
 
 <br>
 
