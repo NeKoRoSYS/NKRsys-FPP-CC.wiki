@@ -32,8 +32,8 @@
 ## Player
 - PlayerManager
 - PlayerMovement
- - MoveData
- - Movement States
+  - MoveData
+  - Movement States
 - PlayerAudio
 
 <br>
