@@ -6,7 +6,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 ## Prefabs and GameObjects
 - Canvas
   - Settings UI and functionality ([`SaveManager`](#User-Interface), [`UISettings`](#User-Interface))
-  - Mobile gameplay UI ([`ControlButton`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlPad`](#NeKoRoSYS-Mobile-Input-Handling))
+  - Mobile gameplay UI ([`ControlButton`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlPad`](#NeKoRoSYS-Mobile-Input-Handling), [`VariableJoystick`](#Modified-Joystick-Pack-By-Fenerax-Studios))
 - Managers
   - InputManager ([`PlayerInput`](#Input-Management))
   - MaterialManager ([`MaterialManager`](#Environment))
@@ -154,8 +154,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - ControlPad
 ### [Modified] Joystick Pack by Fenerax Studios
 - Joystick Base
-- DynamicJoystick
-- FloatingJoystick
 - VariableJoystick
 - EditorGUI
 
