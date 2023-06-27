@@ -5,8 +5,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 <br>
 
 ## Environment
-### - <details><summary>MaterialManager</summary>
-
+- ### <details><summary>MaterialManager</summary>
   - <a href="https://bit.ly/nkrsysfppcc-materialmanager" target="blank"> **Implementation** </a>
   - `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
   - `materialTags[]`: An array of tags that help indicate what material is an object with a given tag supposed to have.
@@ -17,7 +16,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
   ```
   - Classes that use `MaterialManager`: [`PlayerAudio`](#Player)
-
 </details>
 <br>
 
