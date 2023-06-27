@@ -19,13 +19,14 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   - Classes that use `MaterialManager`: [`PlayerAudio`](#Player)
 
 </details>
-
 <br>
 
 ## User Interface
+**Warning** - This save system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
 - SaveManager
 - UISettings
   - SettingsData
+
 <br>
 
 ## Input Management
