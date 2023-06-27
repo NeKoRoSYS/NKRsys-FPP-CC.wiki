@@ -36,7 +36,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
   - Camera
 
 ## User Interface
-**Warning** - This save system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
+**Warning** - This save and load system is not production-ready! Please replace it with a more modular system that you probably already have. I only made these for the sake of prototyping.
 - <details><summary>SaveManager</summary>
 
   - <a href="https://github.com/NeKoRoSYS/NKRsys-FPP-CC/tree/main/Assets/Project/Runtime/Scripts/SaveManager.cs" target="blank"> **Implementation** </a>
@@ -47,8 +47,13 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
     </details>
 
-  - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
-  - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
+  - <details><summary>Loading</summary
+
+    - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
+    - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
+
+    </details>
+
   - (`UISettings`) Usage:
   ```cs
   SaveManager.SaveSettings(this);
