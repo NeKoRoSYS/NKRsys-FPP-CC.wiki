@@ -5,7 +5,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 <br>
 
 ## Environment
-- ### <details><summary>MaterialManager</summary>
+### - <details><summary>MaterialManager</summary>
 
   - <a href="https://bit.ly/nkrsysfppcc-materialmanager" target="blank"> **Implementation** </a>
   - `Instance`: A singleton which makes it easy to access during runtime without caching the class reference into the scripts.
