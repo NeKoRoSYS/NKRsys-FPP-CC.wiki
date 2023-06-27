@@ -152,6 +152,12 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 - EnhancedTouchInitializer
 - ControlButton
 - ControlPad
+### [Modified] Joystick Pack by Fenerax Studios
+- Joystick Base
+- DynamicJoystick
+- FloatingJoystick
+- VariableJoystick
+- EditorGUI
 
 <br>
 
