@@ -45,7 +45,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
     - static void `SaveSettings(UISettings uISettings)`: Saves the data from the `UISettings` class using `BinaryWriter`.
     - static void `SaveSettingsJson(UISettings uISettings)`: A variant of `SaveSettings()`. Saves the data from the `UISettings` class using `JSONUtility`.
 
-  </details>
+    </details>
 
   - static `SettingsData LoadSettings()`: Loads the data for the `UISettings` class if Binary save file exists, otherwise it returns default values.
   - static `SettingsData LoadSettingsJson()`: A variant of `LoadSettings()`. Loads the data for the `UISettings` class if JSON save file exists, otherwise it returns default values.
