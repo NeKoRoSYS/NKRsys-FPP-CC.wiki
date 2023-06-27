@@ -13,7 +13,7 @@
   materialTag[0] = "Grass";
   if (gameObject.tag == MaterialManager.Instance.materialTag[0]) DoGrassStuff();
   ```
-  - Classes that use `MaterialManager`: [`PlayerAudio`](##Player)
+  - Classes that use `MaterialManager`: [`PlayerAudio`](#Player)
 
 </details>
 
