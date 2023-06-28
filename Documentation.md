@@ -6,7 +6,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 ## Prefabs and GameObjects
 - Canvas
   - Settings UI and functionality ([`SaveManager`](#User-Interface), [`UISettings`](#User-Interface))
-  - Mobile gameplay UI ([`ControlButton`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlPad`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlStick`](#NeKoRoSYS-Mobile-Input-Handling))
+  - Mobile gameplay UI ([`ControlButton`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlStick`](#NeKoRoSYS-Mobile-Input-Handling), [`ControlPad`](#NeKoRoSYS-Mobile-Input-Handling))
 - Managers
   - InputManager ([`PlayerInput`](#Input-Management))
   - MaterialManager ([`MaterialManager`](#Environment))
@@ -190,8 +190,8 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 I made this specifically for the Input System package.
 - EnhancedTouchInitializer
 - ControlButton
-- ControlPad
 - ControlStick
+- ControlPad
 
 <br>
 
