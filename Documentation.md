@@ -186,7 +186,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS First Person Per
 
 </details>
 
-### NeKoRoSYS Mobile Input Handling
+### [NeKoRoSYS Mobile Input Handling](https://github.com/NeKoRoSYS/NKRsys-MIH)
 I made this specifically for the Input System package.
 - EnhancedTouchInitializer
 - ControlButton
